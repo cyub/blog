@@ -116,11 +116,13 @@ nav.md-tabs ul.md-tabs__list li.md-tabs__item.md-tabs__item--active {
     max-width: 100%;
     text-align: center;
 }
+
 .md-typeset figure img {
     max-width: 100%;
     height: auto;
     margin: 0 auto;
 }
+
 .md-typeset figure figcaption {
     margin-top: 0.5em;
     font-size: 0.85em;
@@ -162,13 +164,16 @@ nav.md-tabs ul.md-tabs__list li.md-tabs__item.md-tabs__item--active {
     border-collapse: collapse;
     font-size: 0.88em;
 }
+
 .md-typeset table:not([class]) thead th {
     background: var(--md-default-fg-color--lightest);
     font-weight: 700;
 }
+
 .md-typeset table:not([class]) tbody tr:nth-child(even) {
     background: var(--md-default-fg-color--lightest);
 }
+
 .md-typeset table:not([class]) th,
 .md-typeset table:not([class]) td {
     padding: 0.55em 0.8em;
@@ -210,7 +215,34 @@ nav.md-tabs ul.md-tabs__list li.md-tabs__item.md-tabs__item--active {
 .md-typeset a {
     text-decoration: none;
 }
+
 .md-typeset a:hover {
     text-decoration: underline;
     text-underline-offset: 2px;
+}
+
+/* ============ Mermaid：ChatGPT 同款渲染 ============ */
+/* 未渲染（或渲染失败）时显示源码，成功后被内联 SVG 替换 */
+.md-typeset pre.mermaid-chatgpt {
+    margin: 1.4em 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    text-align: center;
+    white-space: normal;
+    overflow-x: auto;
+}
+
+.md-typeset pre.mermaid-chatgpt[data-mermaid-src]>code {
+    display: none;
+}
+
+.md-typeset pre.mermaid-chatgpt svg {
+    display: inline-block;
+    max-width: 100%;
+    height: auto;
+}
+
+.md-main .md-grid {
+    max-width: 70rem;
 }
